@@ -1,0 +1,531 @@
+{
+  "fetchedAt": "2026-11-27T18:01:08.066Z",
+  "scenes": [
+    {
+      "id": "S2A_45QXD_20211227_1_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2021-12-27T04:42:48.472000Z",
+      "date": "2021-12-27",
+      "cloudCoverPct": 0.36,
+      "bbox": [
+        88.653878,
+        20.831591,
+        89.027851,
+        21.69318
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/XD/2021/12/S2A_45QXD_20211227_1_L2A/preview.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QXD_20211227_1_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QXD_20211227_0_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2021-12-27T04:42:48.472000Z",
+      "date": "2021-12-27",
+      "cloudCoverPct": 0.36,
+      "bbox": [
+        88.65204097696127,
+        20.83159053235698,
+        89.02785138563014,
+        21.6931994880985
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/XD/2021/12/S2A_45QXD_20211227_0_L2A/thumbnail.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QXD_20211227_0_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QYD_20211227_0_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2021-12-27T04:42:46.247000Z",
+      "date": "2021-12-27",
+      "cloudCoverPct": 0.44,
+      "bbox": [
+        88.92179300330662,
+        20.685666438735453,
+        89.99319181439786,
+        21.69214219474222
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/YD/2021/12/S2A_45QYD_20211227_0_L2A/thumbnail.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QYD_20211227_0_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QYD_20211227_1_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2021-12-27T04:42:46.246000Z",
+      "date": "2021-12-27",
+      "cloudCoverPct": 0.44,
+      "bbox": [
+        88.9218,
+        20.686569,
+        89.993192,
+        21.692142
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/YD/2021/12/S2A_45QYD_20211227_1_L2A/preview.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QYD_20211227_1_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QYD_20211230_0_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2021-12-30T04:52:40.621000Z",
+      "date": "2021-12-30",
+      "cloudCoverPct": 13.83,
+      "bbox": [
+        88.91994479904979,
+        20.699953887499365,
+        89.22914749516966,
+        21.69214219474222
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/YD/2021/12/S2A_45QYD_20211230_0_L2A/thumbnail.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QYD_20211230_0_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QYD_20211230_1_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2021-12-30T04:52:40.619000Z",
+      "date": "2021-12-30",
+      "cloudCoverPct": 14.52,
+      "bbox": [
+        88.91995617983478,
+        20.701536383345847,
+        89.22914743440398,
+        21.69214219474222
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/YD/2021/12/S2A_45QYD_20211230_1_L2A/thumbnail.jp2",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QYD_20211230_1_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2B_45QXD_20241229_0_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2b",
+      "datetime": "2024-12-29T04:52:45.212000Z",
+      "date": "2024-12-29",
+      "cloudCoverPct": 0,
+      "bbox": [
+        87.96032155960465,
+        20.699993582220333,
+        89.02785138563014,
+        21.700589634636817
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/XD/2024/12/S2B_45QXD_20241229_0_L2A/thumbnail.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_45QXD_20241229_0_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2B_45QYD_20241229_0_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2b",
+      "datetime": "2024-12-29T04:52:40.455000Z",
+      "date": "2024-12-29",
+      "cloudCoverPct": 0,
+      "bbox": [
+        88.91995618007526,
+        20.701536402440528,
+        89.22682893718455,
+        21.69214219474222
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/YD/2024/12/S2B_45QYD_20241229_0_L2A/thumbnail.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_45QYD_20241229_0_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QXD_20241231_1_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2024-12-31T04:42:43.529000Z",
+      "date": "2024-12-31",
+      "cloudCoverPct": 0.02,
+      "bbox": [
+        88.75487437927077,
+        21.29067519047966,
+        89.02785138563014,
+        21.693205921153773
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/XD/2024/12/S2A_45QXD_20241231_1_L2A/thumbnail.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QXD_20241231_1_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QYD_20241231_1_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2024-12-31T04:42:41.699000Z",
+      "date": "2024-12-31",
+      "cloudCoverPct": 0.01,
+      "bbox": [
+        88.92768092964114,
+        21.111597757616135,
+        89.99319181439786,
+        21.69214219474222
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/YD/2024/12/S2A_45QYD_20241231_1_L2A/thumbnail.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QYD_20241231_1_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QXE_20241231_0_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2024-12-31T04:42:36.238000Z",
+      "date": "2024-12-31",
+      "cloudCoverPct": 0.82,
+      "bbox": [
+        88.81847865158379,
+        21.60273046341728,
+        89.03857503496165,
+        22.54615609117657
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/XE/2024/12/S2A_45QXE_20241231_0_L2A/thumbnail.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QXE_20241231_0_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QYE_20241231_0_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2024-12-31T04:42:31.322000Z",
+      "date": "2024-12-31",
+      "cloudCoverPct": 0.26,
+      "bbox": [
+        88.93162715589595,
+        21.588167138730203,
+        90.01232916146482,
+        22.593944232183652
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/YE/2024/12/S2A_45QYE_20241231_0_L2A/thumbnail.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QYE_20241231_0_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "LC08_L2SP_138045_20261101_02_T1",
+      "collection": "landsat-c2-l2",
+      "platform": "landsat-8",
+      "datetime": "2026-11-01T04:31:31.449963Z",
+      "date": "2026-11-01",
+      "cloudCoverPct": 13.6,
+      "bbox": [
+        87.404386,
+        20.60939,
+        89.616459,
+        22.718725
+      ],
+      "previewUrl": null,
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC08_L2SP_138045_20261101_02_T1",
+      "productNote": "USGS Landsat Collection 2 Level-2 Surface Reflectance metadata via Element84 STAC (raw COG assets on AWS S3 requester-pays; visual map layers served via NASA GIBS).",
+      "isVisualOnly": true
+    },
+    {
+      "id": "LC09_L2SP_138045_20261109_02_T1",
+      "collection": "landsat-c2-l2",
+      "platform": "landsat-9",
+      "datetime": "2026-11-09T04:31:32.533968Z",
+      "date": "2026-11-09",
+      "cloudCoverPct": 5.61,
+      "bbox": [
+        87.402646,
+        20.610903,
+        89.61489,
+        22.717554
+      ],
+      "previewUrl": null,
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC09_L2SP_138045_20261109_02_T1",
+      "productNote": "USGS Landsat Collection 2 Level-2 Surface Reflectance metadata via Element84 STAC (raw COG assets on AWS S3 requester-pays; visual map layers served via NASA GIBS).",
+      "isVisualOnly": true
+    },
+    {
+      "id": "LC09_L2SP_138044_20261109_02_T1",
+      "collection": "landsat-c2-l2",
+      "platform": "landsat-9",
+      "datetime": "2026-11-09T04:31:08.634481Z",
+      "date": "2026-11-09",
+      "cloudCoverPct": 1.99,
+      "bbox": [
+        87.731777,
+        22.050363,
+        89.970653,
+        24.159763
+      ],
+      "previewUrl": null,
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC09_L2SP_138044_20261109_02_T1",
+      "productNote": "USGS Landsat Collection 2 Level-2 Surface Reflectance metadata via Element84 STAC (raw COG assets on AWS S3 requester-pays; visual map layers served via NASA GIBS).",
+      "isVisualOnly": true
+    },
+    {
+      "id": "LC08_L2SP_138045_20261117_02_T1",
+      "collection": "landsat-c2-l2",
+      "platform": "landsat-8",
+      "datetime": "2026-11-17T04:31:35.049288Z",
+      "date": "2026-11-17",
+      "cloudCoverPct": 10.22,
+      "bbox": [
+        87.397535,
+        20.609245,
+        89.609494,
+        22.718522
+      ],
+      "previewUrl": null,
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC08_L2SP_138045_20261117_02_T1",
+      "productNote": "USGS Landsat Collection 2 Level-2 Surface Reflectance metadata via Element84 STAC (raw COG assets on AWS S3 requester-pays; visual map layers served via NASA GIBS).",
+      "isVisualOnly": true
+    },
+    {
+      "id": "LC09_L2SP_138045_20261125_02_T1",
+      "collection": "landsat-c2-l2",
+      "platform": "landsat-9",
+      "datetime": "2026-11-25T04:31:30.304576Z",
+      "date": "2026-11-25",
+      "cloudCoverPct": 0.02,
+      "bbox": [
+        87.415071,
+        20.610848,
+        89.627127,
+        22.717558
+      ],
+      "previewUrl": null,
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC09_L2SP_138045_20261125_02_T1",
+      "productNote": "USGS Landsat Collection 2 Level-2 Surface Reflectance metadata via Element84 STAC (raw COG assets on AWS S3 requester-pays; visual map layers served via NASA GIBS).",
+      "isVisualOnly": true
+    },
+    {
+      "id": "LC09_L2SP_138044_20261125_02_T1",
+      "collection": "landsat-c2-l2",
+      "platform": "landsat-9",
+      "datetime": "2026-11-25T04:31:06.405089Z",
+      "date": "2026-11-25",
+      "cloudCoverPct": 0.01,
+      "bbox": [
+        87.744192,
+        22.050324,
+        89.983004,
+        24.159831
+      ],
+      "previewUrl": null,
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/landsat-c2-l2/items/LC09_L2SP_138044_20261125_02_T1",
+      "productNote": "USGS Landsat Collection 2 Level-2 Surface Reflectance metadata via Element84 STAC (raw COG assets on AWS S3 requester-pays; visual map layers served via NASA GIBS).",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QXD_20261126_2_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2026-11-26T04:52:48.642000Z",
+      "date": "2026-11-26",
+      "cloudCoverPct": 0,
+      "bbox": [
+        87.960327,
+        20.701433,
+        89.027851,
+        21.70059
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/XD/2026/11/S2A_45QXD_20261126_2_L2A/preview.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QXD_20261126_2_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QYD_20261126_2_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2026-11-26T04:52:43.866000Z",
+      "date": "2026-11-26",
+      "cloudCoverPct": 0,
+      "bbox": [
+        88.919956,
+        20.701536,
+        89.224199,
+        21.692142
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/YD/2026/11/S2A_45QYD_20261126_2_L2A/preview.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QYD_20261126_2_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QXD_20261126_1_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2026-11-26T04:52:40.402000Z",
+      "date": "2026-11-26",
+      "cloudCoverPct": 0,
+      "bbox": [
+        88.449065,
+        21.552018,
+        89.027851,
+        21.697076
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/XD/2026/11/S2A_45QXD_20261126_1_L2A/preview.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QXD_20261126_1_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QXE_20261126_2_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2026-11-26T04:52:40.320000Z",
+      "date": "2026-11-26",
+      "cloudCoverPct": 0,
+      "bbox": [
+        87.966168,
+        21.602719,
+        89.028416,
+        21.984214
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/XE/2026/11/S2A_45QXE_20261126_2_L2A/preview.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QXE_20261126_2_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QYD_20261126_1_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2026-11-26T04:52:38.925000Z",
+      "date": "2026-11-26",
+      "cloudCoverPct": 0,
+      "bbox": [
+        88.931247,
+        21.509911,
+        89.22683,
+        21.692142
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/YD/2026/11/S2A_45QYD_20261126_1_L2A/preview.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QYD_20261126_1_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QYE_20261126_2_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2026-11-26T04:52:38.434000Z",
+      "date": "2026-11-26",
+      "cloudCoverPct": 0,
+      "bbox": [
+        88.931627,
+        21.60045,
+        89.224203,
+        21.753512
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/YE/2026/11/S2A_45QYE_20261126_2_L2A/preview.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QYE_20261126_2_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QXE_20261126_1_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2026-11-26T04:52:33.716000Z",
+      "date": "2026-11-26",
+      "cloudCoverPct": 0,
+      "bbox": [
+        87.967472,
+        21.603622,
+        89.04083,
+        22.60408
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/XE/2026/11/S2A_45QXE_20261126_1_L2A/preview.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QXE_20261126_1_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    },
+    {
+      "id": "S2A_45QYE_20261126_1_L2A",
+      "collection": "sentinel-2-l2a",
+      "platform": "sentinel-2a",
+      "datetime": "2026-11-26T04:52:30.802000Z",
+      "date": "2026-11-26",
+      "cloudCoverPct": 0.01,
+      "bbox": [
+        88.931639,
+        21.601707,
+        89.457457,
+        22.595244
+      ],
+      "previewUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/45/Q/YE/2026/11/S2A_45QYE_20261126_1_L2A/preview.jpg",
+      "stacSelfUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45QYE_20261126_1_L2A",
+      "productNote": "Copernicus Sentinel-2 Level-2A Bottom-of-Atmosphere Reflectance scene metadata & browse preview via Element84 EarthSearch.",
+      "isVisualOnly": true
+    }
+  ],
+  "gibsLayers": [
+    {
+      "id": "modis-terra-tc",
+      "title": "MODIS Terra True Color",
+      "layerId": "MODIS_Terra_CorrectedReflectance_TrueColor",
+      "satellite": "Terra (EOS AM-1)",
+      "product": "MODIS Corrected Reflectance (Bands 1-4-3)",
+      "resolution": "250 m",
+      "format": "jpg",
+      "tileMatrixSet": "GoogleMapsCompatible_Level9",
+      "startDate": "2000-02-24",
+      "endDate": "2026-11-26",
+      "isQuantitative": false,
+      "note": "Daily visual reflectance browse imagery from NASA GIBS. Suitable for cloud/cyclone/sediment plume inspection; not atmospherically corrected surface reflectance."
+    },
+    {
+      "id": "modis-terra-721",
+      "title": "MODIS Terra False Color (7-2-1)",
+      "layerId": "MODIS_Terra_CorrectedReflectance_Bands721",
+      "satellite": "Terra (EOS AM-1)",
+      "product": "MODIS Corrected Reflectance (SWIR-NIR-Red)",
+      "resolution": "250 m",
+      "format": "jpg",
+      "tileMatrixSet": "GoogleMapsCompatible_Level9",
+      "startDate": "2000-02-24",
+      "endDate": "2026-11-26",
+      "isQuantitative": false,
+      "note": "SWIR/NIR false-color composite highlighting vegetated mangrove islands (bright green) against turbid estuarine waters and burn/inundation scars."
+    },
+    {
+      "id": "viirs-snpp-tc",
+      "title": "VIIRS Suomi NPP True Color",
+      "layerId": "VIIRS_SNPP_CorrectedReflectance_TrueColor",
+      "satellite": "Suomi NPP",
+      "product": "VIIRS Corrected Reflectance",
+      "resolution": "250 m",
+      "format": "jpg",
+      "tileMatrixSet": "GoogleMapsCompatible_Level9",
+      "startDate": "2015-11-24",
+      "endDate": "2026-11-26",
+      "isQuantitative": false,
+      "note": "High-swath daily true-color observation from Suomi NPP VIIRS."
+    },
+    {
+      "id": "modis-terra-ndvi",
+      "title": "MODIS Terra 8-Day NDVI Visual",
+      "layerId": "MODIS_Terra_NDVI_8Day",
+      "satellite": "Terra (EOS AM-1)",
+      "product": "MODIS L3 8-Day NDVI Browse Layer",
+      "resolution": "250 m",
+      "format": "png",
+      "tileMatrixSet": "GoogleMapsCompatible_Level9",
+      "startDate": "2000-02-26",
+      "endDate": "2026-11-17",
+      "isQuantitative": false,
+      "note": "Color-mapped NDVI browse overlay for visual spatial comparison. Quantitative NDVI calculations in LIMEN use raw MOD13Q1 v6.1 integers from ORNL DAAC."
+    }
+  ]
+}

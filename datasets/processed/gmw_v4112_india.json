@@ -1,0 +1,336 @@
+{
+  "fetchedAt": "2026-11-27T18:01:11.519Z",
+  "version": "4.1.12",
+  "scopeNote": "Official Global Mangrove Watch v4.1.12 national bias-corrected mangrove extent for India (ISO: IND, 1985–2025) with 95% confidence bounds. Regional Sundarbans 30 m GeoTIFF/GeoPackage extraction requires local tile import.",
+  "points": [
+    {
+      "year": 1985,
+      "extentHa": 349106.84,
+      "lower95Ha": 325610.91,
+      "upper95Ha": 382620.02,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1986,
+      "extentHa": 349099.49,
+      "lower95Ha": 325604.06,
+      "upper95Ha": 382611.96,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1987,
+      "extentHa": 349245.66,
+      "lower95Ha": 325740.39,
+      "upper95Ha": 382772.16,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1988,
+      "extentHa": 349510.57,
+      "lower95Ha": 325987.47,
+      "upper95Ha": 383062.5,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1989,
+      "extentHa": 349557.84,
+      "lower95Ha": 326031.56,
+      "upper95Ha": 383114.31,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1990,
+      "extentHa": 349923.32,
+      "lower95Ha": 326372.44,
+      "upper95Ha": 383514.87,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1991,
+      "extentHa": 349801.7,
+      "lower95Ha": 326259.01,
+      "upper95Ha": 383381.59,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1992,
+      "extentHa": 349983.1,
+      "lower95Ha": 326428.2,
+      "upper95Ha": 383580.4,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1993,
+      "extentHa": 350663.17,
+      "lower95Ha": 327062.5,
+      "upper95Ha": 384325.75,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1994,
+      "extentHa": 354558.91,
+      "lower95Ha": 330696.05,
+      "upper95Ha": 388595.47,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1995,
+      "extentHa": 357489.75,
+      "lower95Ha": 333429.63,
+      "upper95Ha": 391807.66,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1996,
+      "extentHa": 359111.88,
+      "lower95Ha": 334942.58,
+      "upper95Ha": 393585.51,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1997,
+      "extentHa": 360406.67,
+      "lower95Ha": 336150.23,
+      "upper95Ha": 395004.6,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1998,
+      "extentHa": 361739.32,
+      "lower95Ha": 337393.19,
+      "upper95Ha": 396465.17,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 1999,
+      "extentHa": 360938.2,
+      "lower95Ha": 336645.99,
+      "upper95Ha": 395587.15,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2000,
+      "extentHa": 363233.06,
+      "lower95Ha": 338786.4,
+      "upper95Ha": 398102.31,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2001,
+      "extentHa": 363964.22,
+      "lower95Ha": 339468.35,
+      "upper95Ha": 398903.66,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2002,
+      "extentHa": 364210.26,
+      "lower95Ha": 339697.83,
+      "upper95Ha": 399173.32,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2003,
+      "extentHa": 365109.8,
+      "lower95Ha": 340536.83,
+      "upper95Ha": 400159.21,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2004,
+      "extentHa": 368721.66,
+      "lower95Ha": 343905.6,
+      "upper95Ha": 404117.8,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2005,
+      "extentHa": 372385.04,
+      "lower95Ha": 347322.42,
+      "upper95Ha": 408132.85,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2006,
+      "extentHa": 375136.92,
+      "lower95Ha": 349889.1,
+      "upper95Ha": 411148.91,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2007,
+      "extentHa": 377827.12,
+      "lower95Ha": 352398.23,
+      "upper95Ha": 414097.35,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2008,
+      "extentHa": 381175.25,
+      "lower95Ha": 355521.02,
+      "upper95Ha": 417766.89,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2009,
+      "extentHa": 385798.6,
+      "lower95Ha": 359833.22,
+      "upper95Ha": 422834.08,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2010,
+      "extentHa": 386247.79,
+      "lower95Ha": 360252.17,
+      "upper95Ha": 423326.38,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2011,
+      "extentHa": 386688.86,
+      "lower95Ha": 360663.55,
+      "upper95Ha": 423809.79,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2012,
+      "extentHa": 387831.58,
+      "lower95Ha": 361729.36,
+      "upper95Ha": 425062.21,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2013,
+      "extentHa": 390422.73,
+      "lower95Ha": 364146.12,
+      "upper95Ha": 427902.1,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2014,
+      "extentHa": 404395.83,
+      "lower95Ha": 377178.8,
+      "upper95Ha": 443216.58,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2015,
+      "extentHa": 410534.37,
+      "lower95Ha": 382904.19,
+      "upper95Ha": 449944.4,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2016,
+      "extentHa": 413289.86,
+      "lower95Ha": 385474.23,
+      "upper95Ha": 452964.41,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2017,
+      "extentHa": 416095.01,
+      "lower95Ha": 388090.58,
+      "upper95Ha": 456038.84,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2018,
+      "extentHa": 419486.52,
+      "lower95Ha": 391253.84,
+      "upper95Ha": 459755.93,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2019,
+      "extentHa": 426606.99,
+      "lower95Ha": 397895.08,
+      "upper95Ha": 467559.94,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2020,
+      "extentHa": 439477.7,
+      "lower95Ha": 409899.55,
+      "upper95Ha": 481666.2,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2021,
+      "extentHa": 446468.95,
+      "lower95Ha": 416420.27,
+      "upper95Ha": 489328.59,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2022,
+      "extentHa": 453036.44,
+      "lower95Ha": 422545.74,
+      "upper95Ha": 496526.53,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2023,
+      "extentHa": 458177.27,
+      "lower95Ha": 427340.58,
+      "upper95Ha": 502160.87,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2024,
+      "extentHa": 463086.01,
+      "lower95Ha": 431918.95,
+      "upper95Ha": 507540.83,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    },
+    {
+      "year": 2025,
+      "extentHa": 467068.18,
+      "lower95Ha": 435633.11,
+      "upper95Ha": 511905.28,
+      "scope": "INDIA_NATIONAL_GMW",
+      "version": "v4.1.12"
+    }
+  ],
+  "sourceUrl": "https://doi.org/10.5281/zenodo.21346456"
+}

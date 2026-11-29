@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    --bg-canvas: #070b12;
+    --bg-surface: #0c131f;
+    --bg-elevated: #111b2b;
+    --border-hairline: #1e2d42;
+    --text-primary: #e8eef5;
+    --text-muted: #94a3b8;
+    --accent-cyan: #22d3ee;
+    --accent-forest: #1b5e4a;
+    --accent-amber: #f59e0b;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Leaflet dark observatory map overrides */
+.leaflet-container {
+  background: #060a10;
+  font-family: var(--font-sans);
+}
+
+.leaflet-control-attribution {
+  background: rgba(7, 11, 18, 0.82) !important;
+  color: #94a3b8 !important;
+  font-size: 10px !important;
+  border-top: 1px solid #1e2d42 !important;
+  border-left: 1px solid #1e2d42 !important;
+}
+
+.leaflet-control-attribution a {
+  color: #67e8f9 !important;
+}
+
+.leaflet-control-zoom a {
+  background-color: #0c131f !important;
+  color: #e8eef5 !important;
+  border-color: #1e2d42 !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #162235 !important;
+  color: #22d3ee !important;
+}
+
+/* Print-friendly report styling */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-surface {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+  }
+  .print-muted {
+    color: #475569 !important;
+  }
+  .print-break-before {
+    break-before: page;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

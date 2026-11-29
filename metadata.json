@@ -1,0 +1,6 @@
+{
+  "name": "LIMEN Mini",
+  "description": "Ecological Resilience Intelligence and Multidimensional Environmental Analysis Platform for the Indian Sundarbans (v0.1.0).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

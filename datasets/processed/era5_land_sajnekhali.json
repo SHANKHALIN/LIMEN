@@ -1,0 +1,673 @@
+{
+  "siteId": "sajnekhali",
+  "fetchedAt": "2026-11-27T18:01:09.722Z",
+  "gridLat": 22.099998,
+  "gridLon": 88.80002,
+  "observations": [
+    {
+      "date": "2020-01-01",
+      "tempMeanC": 19.22,
+      "soilMoistureM3M3": 0.3186,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2020-02-01",
+      "tempMeanC": 21.57,
+      "soilMoistureM3M3": 0.2439,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2020-03-01",
+      "tempMeanC": 26.53,
+      "soilMoistureM3M3": 0.2453,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2020-04-01",
+      "tempMeanC": 28.57,
+      "soilMoistureM3M3": 0.2937,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2020-05-01",
+      "tempMeanC": 28.75,
+      "soilMoistureM3M3": 0.4105,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2020-06-01",
+      "tempMeanC": 28.77,
+      "soilMoistureM3M3": 0.4756,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2020-07-01",
+      "tempMeanC": 28.68,
+      "soilMoistureM3M3": 0.4755,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2020-08-01",
+      "tempMeanC": 28.26,
+      "soilMoistureM3M3": 0.4735,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2020-09-01",
+      "tempMeanC": 28.47,
+      "soilMoistureM3M3": 0.4781,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2020-10-01",
+      "tempMeanC": 27.63,
+      "soilMoistureM3M3": 0.4466,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2020-11-01",
+      "tempMeanC": 23.88,
+      "soilMoistureM3M3": 0.3254,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2020-12-01",
+      "tempMeanC": 20.7,
+      "soilMoistureM3M3": 0.2127,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2021-01-01",
+      "tempMeanC": 20.88,
+      "soilMoistureM3M3": 0.2042,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2021-02-01",
+      "tempMeanC": 22.94,
+      "soilMoistureM3M3": 0.202,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2021-03-01",
+      "tempMeanC": 28.08,
+      "soilMoistureM3M3": 0.2058,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2021-04-01",
+      "tempMeanC": 29.46,
+      "soilMoistureM3M3": 0.2042,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2021-05-01",
+      "tempMeanC": 29.54,
+      "soilMoistureM3M3": 0.3307,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2021-06-01",
+      "tempMeanC": 28.64,
+      "soilMoistureM3M3": 0.4658,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2021-07-01",
+      "tempMeanC": 28.28,
+      "soilMoistureM3M3": 0.4775,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2021-08-01",
+      "tempMeanC": 28.12,
+      "soilMoistureM3M3": 0.477,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2021-09-01",
+      "tempMeanC": 27.37,
+      "soilMoistureM3M3": 0.4775,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2021-10-01",
+      "tempMeanC": 27.35,
+      "soilMoistureM3M3": 0.4546,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2021-11-01",
+      "tempMeanC": 23.65,
+      "soilMoistureM3M3": 0.3254,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2021-12-01",
+      "tempMeanC": 19.93,
+      "soilMoistureM3M3": 0.3749,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2022-01-01",
+      "tempMeanC": 19.05,
+      "soilMoistureM3M3": 0.3042,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2022-02-01",
+      "tempMeanC": 21.45,
+      "soilMoistureM3M3": 0.2905,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2022-03-01",
+      "tempMeanC": 27.33,
+      "soilMoistureM3M3": 0.2084,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2022-04-01",
+      "tempMeanC": 29.32,
+      "soilMoistureM3M3": 0.2044,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2022-05-01",
+      "tempMeanC": 29.53,
+      "soilMoistureM3M3": 0.3666,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2022-06-01",
+      "tempMeanC": 29.26,
+      "soilMoistureM3M3": 0.3912,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2022-07-01",
+      "tempMeanC": 28.28,
+      "soilMoistureM3M3": 0.4738,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2022-08-01",
+      "tempMeanC": 28.11,
+      "soilMoistureM3M3": 0.4693,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2022-09-01",
+      "tempMeanC": 28.08,
+      "soilMoistureM3M3": 0.4743,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2022-10-01",
+      "tempMeanC": 26.66,
+      "soilMoistureM3M3": 0.4412,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2022-11-01",
+      "tempMeanC": 23.68,
+      "soilMoistureM3M3": 0.2609,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2022-12-01",
+      "tempMeanC": 21.32,
+      "soilMoistureM3M3": 0.2071,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2023-01-01",
+      "tempMeanC": 20.71,
+      "soilMoistureM3M3": 0.2042,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2023-02-01",
+      "tempMeanC": 23.77,
+      "soilMoistureM3M3": 0.203,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2023-03-01",
+      "tempMeanC": 26.76,
+      "soilMoistureM3M3": 0.3067,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2023-04-01",
+      "tempMeanC": 29.75,
+      "soilMoistureM3M3": 0.2902,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2023-05-01",
+      "tempMeanC": 30.37,
+      "soilMoistureM3M3": 0.2778,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2023-06-01",
+      "tempMeanC": 30.51,
+      "soilMoistureM3M3": 0.3081,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2023-07-01",
+      "tempMeanC": 28.88,
+      "soilMoistureM3M3": 0.4791,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2023-08-01",
+      "tempMeanC": 28.78,
+      "soilMoistureM3M3": 0.4682,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2023-09-01",
+      "tempMeanC": 28.32,
+      "soilMoistureM3M3": 0.4726,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2023-10-01",
+      "tempMeanC": 27.52,
+      "soilMoistureM3M3": 0.4038,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2023-11-01",
+      "tempMeanC": 24.83,
+      "soilMoistureM3M3": 0.3558,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2023-12-01",
+      "tempMeanC": 20.78,
+      "soilMoistureM3M3": 0.3544,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2024-01-01",
+      "tempMeanC": 19.24,
+      "soilMoistureM3M3": 0.2695,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2024-02-01",
+      "tempMeanC": 23.33,
+      "soilMoistureM3M3": 0.2327,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2024-03-01",
+      "tempMeanC": 26.85,
+      "soilMoistureM3M3": 0.2705,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2024-04-01",
+      "tempMeanC": 31.67,
+      "soilMoistureM3M3": 0.205,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2024-05-01",
+      "tempMeanC": 30.15,
+      "soilMoistureM3M3": 0.3951,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2024-06-01",
+      "tempMeanC": 30.44,
+      "soilMoistureM3M3": 0.3603,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2024-07-01",
+      "tempMeanC": 28.62,
+      "soilMoistureM3M3": 0.4777,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2024-08-01",
+      "tempMeanC": 27.81,
+      "soilMoistureM3M3": 0.475,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2024-09-01",
+      "tempMeanC": 28.41,
+      "soilMoistureM3M3": 0.4756,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2024-10-01",
+      "tempMeanC": 27.95,
+      "soilMoistureM3M3": 0.469,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2024-11-01",
+      "tempMeanC": 24.34,
+      "soilMoistureM3M3": 0.3338,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2024-12-01",
+      "tempMeanC": 20.82,
+      "soilMoistureM3M3": 0.2307,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2025-01-01",
+      "tempMeanC": 20.23,
+      "soilMoistureM3M3": 0.2054,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2025-02-01",
+      "tempMeanC": 24.33,
+      "soilMoistureM3M3": 0.2152,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2025-03-01",
+      "tempMeanC": 27.68,
+      "soilMoistureM3M3": 0.2035,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2025-04-01",
+      "tempMeanC": 28.93,
+      "soilMoistureM3M3": 0.3016,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2025-05-01",
+      "tempMeanC": 29.36,
+      "soilMoistureM3M3": 0.3683,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2025-06-01",
+      "tempMeanC": 28.72,
+      "soilMoistureM3M3": 0.4687,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2025-07-01",
+      "tempMeanC": 27.99,
+      "soilMoistureM3M3": 0.4753,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2025-08-01",
+      "tempMeanC": 27.96,
+      "soilMoistureM3M3": 0.4725,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2025-09-01",
+      "tempMeanC": 28.2,
+      "soilMoistureM3M3": 0.4672,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2025-10-01",
+      "tempMeanC": 27.43,
+      "soilMoistureM3M3": 0.4246,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2025-11-01",
+      "tempMeanC": 23.42,
+      "soilMoistureM3M3": 0.2972,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2025-12-01",
+      "tempMeanC": 19.95,
+      "soilMoistureM3M3": 0.2064,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2026-01-01",
+      "tempMeanC": 19.31,
+      "soilMoistureM3M3": 0.2028,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2026-02-01",
+      "tempMeanC": 22.95,
+      "soilMoistureM3M3": 0.203,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2026-03-01",
+      "tempMeanC": 26.45,
+      "soilMoistureM3M3": 0.2755,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2026-04-01",
+      "tempMeanC": 28.87,
+      "soilMoistureM3M3": 0.2912,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2026-05-01",
+      "tempMeanC": 29.44,
+      "soilMoistureM3M3": 0.3729,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2026-06-01",
+      "tempMeanC": 29.99,
+      "soilMoistureM3M3": 0.4219,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2026-07-01",
+      "tempMeanC": 27.95,
+      "soilMoistureM3M3": 0.477,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2026-08-01",
+      "tempMeanC": 28.28,
+      "soilMoistureM3M3": 0.4766,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2026-09-01",
+      "tempMeanC": 28.23,
+      "soilMoistureM3M3": 0.4663,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2026-10-01",
+      "tempMeanC": 27.77,
+      "soilMoistureM3M3": 0.4059,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    },
+    {
+      "date": "2026-11-01",
+      "tempMeanC": 25.37,
+      "soilMoistureM3M3": 0.4197,
+      "precipSumMm": null,
+      "gridLat": 22.099998,
+      "gridLon": 88.80002
+    }
+  ],
+  "sourceUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=22.123&longitude=88.828&start_date=2020-01-01&end_date=2026-11-20&daily=temperature_2m_mean,precipitation_sum,soil_moisture_0_to_7cm_mean&models=era5_land"
+}

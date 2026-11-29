@@ -1,0 +1,380 @@
+{
+  "siteId": "sajnekhali",
+  "fetchedAt": "2026-11-27T18:04:51.412Z",
+  "version": "v2.0",
+  "observations": [
+    {
+      "date": "2020-01-01",
+      "precipMm": 22.63,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2020-02-01",
+      "precipMm": 16.33,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2020-03-01",
+      "precipMm": 44.99,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2020-04-01",
+      "precipMm": 79.12,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2020-05-01",
+      "precipMm": 211.35,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2020-06-01",
+      "precipMm": 375.64,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2020-07-01",
+      "precipMm": 311.26,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2020-08-01",
+      "precipMm": 473,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2020-09-01",
+      "precipMm": 189.72,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2020-10-01",
+      "precipMm": 154.11,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2020-11-01",
+      "precipMm": 14.62,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2020-12-01",
+      "precipMm": 3.42,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2021-01-01",
+      "precipMm": 7.34,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2021-02-01",
+      "precipMm": 13.85,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2021-03-01",
+      "precipMm": 5.09,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2021-04-01",
+      "precipMm": 15.31,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2021-05-01",
+      "precipMm": 153.58,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2021-06-01",
+      "precipMm": 358.36,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2021-07-01",
+      "precipMm": 581.59,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2021-08-01",
+      "precipMm": 326.27,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2021-09-01",
+      "precipMm": 460.53,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2021-10-01",
+      "precipMm": 202.91,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2021-11-01",
+      "precipMm": 7.29,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2021-12-01",
+      "precipMm": 43.37,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2022-01-01",
+      "precipMm": 18.43,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2022-02-01",
+      "precipMm": 62.88,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2022-03-01",
+      "precipMm": 6.29,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2022-04-01",
+      "precipMm": 17.29,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2022-05-01",
+      "precipMm": 149.46,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2022-06-01",
+      "precipMm": 150.56,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2022-07-01",
+      "precipMm": 153.11,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2022-08-01",
+      "precipMm": 331.44,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2022-09-01",
+      "precipMm": 267.63,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2022-10-01",
+      "precipMm": 243.87,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2022-11-01",
+      "precipMm": 6.02,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2022-12-01",
+      "precipMm": 5.43,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2023-01-01",
+      "precipMm": 7.34,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2023-02-01",
+      "precipMm": 12.22,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2023-03-01",
+      "precipMm": 72.37,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2023-04-01",
+      "precipMm": 43.64,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2023-05-01",
+      "precipMm": 58.14,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2023-06-01",
+      "precipMm": 231.31,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2023-07-01",
+      "precipMm": 193.25,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2023-08-01",
+      "precipMm": 351.68,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2023-09-01",
+      "precipMm": 301.35,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2023-10-01",
+      "precipMm": 137.23,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2023-11-01",
+      "precipMm": 20.23,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2023-12-01",
+      "precipMm": 24.4,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2024-01-01",
+      "precipMm": 19.72,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2024-02-01",
+      "precipMm": 27.81,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2024-03-01",
+      "precipMm": 42.37,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2024-04-01",
+      "precipMm": 8.92,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2024-05-01",
+      "precipMm": 174.16,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2024-06-01",
+      "precipMm": 120.48,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2024-07-01",
+      "precipMm": 292.82,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2024-08-01",
+      "precipMm": 720.56,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2024-09-01",
+      "precipMm": 385.1,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2024-10-01",
+      "precipMm": 260.92,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2024-11-01",
+      "precipMm": 6.94,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2024-12-01",
+      "precipMm": 8.47,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2025-01-01",
+      "precipMm": 7.34,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    },
+    {
+      "date": "2025-02-01",
+      "precipMm": 30.16,
+      "version": "v2.0",
+      "sourceEndpoint": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+    }
+  ],
+  "sourceUrl": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/chirps20GlobalMonthlyP05.json?precip%5B(2020-01-01T00:00:00Z):1:(last)%5D%5B(22.123)%5D%5B(88.828)%5D"
+}
